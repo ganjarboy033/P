@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexora Cloud</string>
+    <string name="app_name_short">Nexora</string>
+    <string name="app_name_vault">Cloud Vault</string>
+    <string name="app_name_gallery">Galeri Awan</string>
+    <string name="quick_share_label">Quick NexoraCloud</string>
+    <string name="shortcut_sync_scan_short">Scan Aman</string>
+    <string name="shortcut_sync_scan_long">Scan &amp; Aman Dihapus</string>
+    <string name="shortcut_search_short">Cari Cloud</string>
+    <string name="shortcut_search_long">Cari Lintas Cloud</string>
+    <string name="shortcut_transfers_short">Transfer</string>
+    <string name="shortcut_transfers_long">Transfer &amp; Arsip</string>
+</resources>

@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+.kotlin/
+.build-outputs/
+.aistudio/
+public/
+debug.keystore
+debug.keystore.base64
+local.properties
+.idea/
+*.iml

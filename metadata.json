@@ -1,0 +1,6 @@
+{
+  "name": "Nexora Cloud",
+  "description": "Telegram media vault and cloud app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

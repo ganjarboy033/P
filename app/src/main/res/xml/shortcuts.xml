@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="sync_scan"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scan"
+        android:shortcutShortLabel="@string/shortcut_sync_scan_short"
+        android:shortcutLongLabel="@string/shortcut_sync_scan_long">
+        <intent
+            android:action="com.nexoracloud.app.ACTION_SHORTCUT_SYNC_SCAN"
+            android:targetPackage="com.nexoracloud.app"
+            android:targetClass="com.nexoracloud.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="search_cloud"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_search"
+        android:shortcutShortLabel="@string/shortcut_search_short"
+        android:shortcutLongLabel="@string/shortcut_search_long">
+        <intent
+            android:action="com.nexoracloud.app.ACTION_SHORTCUT_SEARCH"
+            android:targetPackage="com.nexoracloud.app"
+            android:targetClass="com.nexoracloud.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="transfers"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_transfers"
+        android:shortcutShortLabel="@string/shortcut_transfers_short"
+        android:shortcutLongLabel="@string/shortcut_transfers_long">
+        <intent
+            android:action="com.nexoracloud.app.ACTION_SHORTCUT_TRANSFERS"
+            android:targetPackage="com.nexoracloud.app"
+            android:targetClass="com.nexoracloud.app.MainActivity" />
+    </shortcut>
+</shortcuts>
